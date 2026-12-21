@@ -8,4 +8,4 @@ Infinity,4376,Mark rates as missing
 Negative cells,2446321,Flag missing windows and clip negatives
 Constants,8,Test variance on training only
 Repeated columns,14,Remove redundant measurements
-Encoding,2180,Normalize web attack separators
+Encoding,2180,Normalize web attack separators.
