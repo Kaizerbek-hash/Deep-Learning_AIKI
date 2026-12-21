@@ -7,4 +7,4 @@
 - A2, A3 and A4 are reserved for the remaining assignments.
 - [AI use](AI_USAGE.md)
 
-Use the requirements in A1 for Assignment 1. The root environment belongs to the existing course work.
+Use the requirements in A1 for Assignment 1. The root environment belongs to the existing course work. 
