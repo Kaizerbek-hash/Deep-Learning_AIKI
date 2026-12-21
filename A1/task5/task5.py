@@ -1,4 +1,4 @@
-# %%
+ # %%
 from sklearn.metrics import (precision_recall_curve, confusion_matrix, roc_auc_score,
                              ConfusionMatrixDisplay)
 def cut(ytrue,score):
