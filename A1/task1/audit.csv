@@ -1,0 +1,11 @@
+,Count,Action
+Rows,2830743,Keep source metadata outside predictors
+Features,78,Numeric flow features
+Copies,331200,Collapse copies before partitioning
+Mixed vectors,719,Remove ambiguous groups
+NaN,1358,Impute from training medians
+Infinity,4376,Mark rates as missing
+Negative cells,2446321,Flag missing windows and clip negatives
+Constants,8,Test variance on training only
+Repeated columns,14,Remove redundant measurements
+Encoding,2180,Normalize web attack separators

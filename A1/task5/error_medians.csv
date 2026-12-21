@@ -1,0 +1,16 @@
+type,family,us,fwd,bwd,avg_bytes
+FN,Bot,999875,3,3,3
+FN,DDoS,8993,2,1,8
+FN,DoS GoldenEye,1157312,2,0,0
+FN,DoS Hulk,794,2,0,0
+FN,DoS Slowhttptest,10712,1,3,290
+FN,DoS slowloris,999120,2,0,0
+FN,FTP-Patator,80,1,1,0
+FN,Heartbleed,24719668,590,436,1608.106201
+FN,Infiltration,69483112,20,20,97.25
+FN,PortScan,12993,4,2,6.833333492
+FN,SSH-Patator,102.5,1,1,0
+FN,Web Attack - Brute Force,71.5,1,1,0
+FN,Web Attack - Sql Injection,5009041,4,4,131.625
+FN,Web Attack - XSS,351,2,0,0
+FP,BENIGN,1002361,4,0,0

@@ -1,0 +1,23 @@
+day,session,Label,extra,conflict,NaN,Inf,negative
+Friday,Friday-WorkingHours-Afternoon-DDos,BENIGN,2622,5,4,60,74795
+Friday,Friday-WorkingHours-Afternoon-DDos,DDoS,11,6,0,4,46553
+Friday,Friday-WorkingHours-Afternoon-PortScan,BENIGN,5767,7,15,475,137437
+Friday,Friday-WorkingHours-Afternoon-PortScan,PortScan,68111,1053,0,252,71
+Friday,Friday-WorkingHours-Morning,BENIGN,10840,10,28,196,214522
+Friday,Friday-WorkingHours-Morning,Bot,13,0,0,20,0
+Monday,Monday-WorkingHours,BENIGN,36991,33,64,810,524256
+Thursday,Thursday-WorkingHours-Afternoon-Infilteration,BENIGN,45988,620,18,396,267153
+Thursday,Thursday-WorkingHours-Afternoon-Infilteration,Infiltration,0,0,0,0,4
+Thursday,Thursday-WorkingHours-Morning-WebAttacks,BENIGN,15762,9,20,250,184584
+Thursday,Thursday-WorkingHours-Morning-WebAttacks,Web Attack ï¿½ Brute Force,37,0,0,0,0
+Thursday,Thursday-WorkingHours-Morning-WebAttacks,Web Attack ï¿½ Sql Injection,0,0,0,0,0
+Thursday,Thursday-WorkingHours-Morning-WebAttacks,Web Attack ï¿½ XSS,0,0,0,0,17
+Tuesday,Tuesday-WorkingHours,BENIGN,34545,33,201,321,455826
+Tuesday,Tuesday-WorkingHours,FTP-Patator,2005,0,0,6,1498
+Tuesday,Tuesday-WorkingHours,SSH-Patator,2678,0,0,0,14
+Wednesday,Wednesday-workingHours,BENIGN,46902,49,59,637,464959
+Wednesday,Wednesday-workingHours,DoS GoldenEye,11,0,0,0,2587
+Wednesday,Wednesday-workingHours,DoS Hulk,58224,5317,949,949,67227
+Wednesday,Wednesday-workingHours,DoS Slowhttptest,271,0,0,0,3172
+Wednesday,Wednesday-workingHours,DoS slowloris,422,2,0,0,1642
+Wednesday,Wednesday-workingHours,Heartbleed,0,0,0,0,4
