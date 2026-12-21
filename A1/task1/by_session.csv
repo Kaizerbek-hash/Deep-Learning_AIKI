@@ -1,4 +1,4 @@
-day,session,Label,extra,conflict,NaN,Inf,negative
+day ,session,Label,extra,conflict,NaN,Inf,negative
 Friday,Friday-WorkingHours-Afternoon-DDos,BENIGN,2622,5,4,60,74795
 Friday,Friday-WorkingHours-Afternoon-DDos,DDoS,11,6,0,4,46553
 Friday,Friday-WorkingHours-Afternoon-PortScan,BENIGN,5767,7,15,475,137437
